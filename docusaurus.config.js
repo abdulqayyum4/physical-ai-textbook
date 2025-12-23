@@ -39,7 +39,7 @@ const config = {
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
           editUrl:
-            'https://github.com/abdul-qayyum/physical-ai-textbook/edit/main/',
+            'https://github.com/abdulqayyum4/physical-ai-textbook/edit/main/',
         },
         blog: false, // Disable blog if not needed
         theme: {
@@ -68,7 +68,7 @@ const config = {
             label: 'Textbook',
           },
           {
-            href: 'https://github.com/abdul-qayyum/physical-ai-textbook',
+            href: 'https://github.com/abdulqayyum4/physical-ai-textbook',
             label: 'GitHub',
             position: 'right',
           },
@@ -103,7 +103,7 @@ const config = {
             items: [
               {
                 label: 'GitHub',
-                href: 'https://github.com/abdul-qayyum/physical-ai-textbook',
+                href: 'https://github.com/abdulqayyum4/physical-ai-textbook',
               },
             ],
           },
